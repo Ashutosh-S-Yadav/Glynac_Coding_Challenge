@@ -1,0 +1,11 @@
+GET_RELATIONSHIP Bill Siblings
+GET_RELATIONSHIP Flora Son
+GET_RELATIONSHIP Victoire Sister-In-Law
+GET_RELATIONSHIP Remus Maternal-Aunt
+GET_RELATIONSHIP Lily Paternal-Uncle
+GET_RELATIONSHIP Hugo Maternal-Aunt
+ADD_CHILD Flora Newborn Male
+GET_RELATIONSHIP Flora Son
+GET_RELATIONSHIP Victoire Siblings
+ADD_CHILD InvalidPerson Child Male
+GET_RELATIONSHIP NonExistent Siblings
